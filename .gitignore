@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+# generated artefacts
+models/*.pkl
+models/*.json
+database/*.db
+exports/*
+!exports/.gitkeep
+dataset/*.csv
