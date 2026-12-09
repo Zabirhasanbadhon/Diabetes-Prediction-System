@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>An ML-powered desktop application for diabetes prediction using patient medical measurements.</b>
+  <b>A desktop application for diabetes prediction using patient medical measurements.</b>
   <br />
   Built with Python, Scikit-learn, Tkinter, and SQLite.
 </p>
